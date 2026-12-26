@@ -298,6 +298,8 @@ sup{font-size:.7em;font-style:normal}
 .tag.real{border-color:color-mix(in srgb,var(--cyan) 55%,transparent);color:var(--cyan);background:color-mix(in srgb,var(--cyan) 10%,transparent)}
 .tag.adapt{border-color:color-mix(in srgb,var(--amber) 50%,transparent);color:var(--amber);background:color-mix(in srgb,var(--amber) 10%,transparent)}
 .tag.mock{border-color:color-mix(in srgb,var(--violet) 50%,transparent);color:var(--violet);background:color-mix(in srgb,var(--violet) 10%,transparent)}
+.tag.variant{border-color:color-mix(in srgb,var(--pink) 52%,transparent);color:var(--pink);background:color-mix(in srgb,var(--pink) 10%,transparent)}
+.tag.added{border-color:color-mix(in srgb,var(--green) 50%,transparent);color:var(--green);background:color-mix(in srgb,var(--green) 10%,transparent)}
 .lv{display:inline-flex;padding:2px 8px;border-radius:999px;font-size:10.5px;border:1px solid var(--line);color:var(--dim)}
 .lv.a{color:var(--green);border-color:color-mix(in srgb,var(--green) 45%,transparent)}
 .lv.b{color:var(--cyan);border-color:color-mix(in srgb,var(--cyan) 45%,transparent)}
@@ -2557,7 +2559,7 @@ html.theme-fade body,html.theme-fade body *,html.theme-fade body *::before,html.
 
 /* ============ 更新日志弹窗：分组与变更类型徽标 ============ */
 #changelog .guidebox{max-width:580px}
-#changelog .cl-body{padding:13px 18px 4px;max-height:min(56vh,470px);overflow:auto;overscroll-behavior:contain;animation:clIn .3s cubic-bezier(.2,.72,.3,1) both}
+#changelog .cl-body{padding:13px 18px 4px;max-height:min(62vh,530px);overflow:auto;overscroll-behavior:contain;animation:clIn .3s cubic-bezier(.2,.72,.3,1) both}
 #changelog .cl-sec{margin-bottom:13px}
 #changelog .cl-sec:last-child{margin-bottom:2px}
 #changelog .cl-sec-t{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:11.5px;font-weight:700;color:var(--dim2);letter-spacing:.04em}
@@ -3533,22 +3535,23 @@ body.cl-lock{overflow:hidden}
       <img class="guideavatar" src="whale-avatar.jpg" alt="本鲸">
       <div>
         <span class="guidekick">更新日志 · 2026-12-27</span>
-        <h3 id="changelogTitle">贴纸抠干净啦，夜色也更柔</h3>
-        <p id="changelogDesc">这次把鲸鱼娘贴纸 03 换成透明背景抠图版，暗色学习卡插画也降了亮；三角函数、导函数和 110 道题库都在。</p>
+        <h3 id="changelogTitle">所有随手练，都长一个样啦</h3>
+        <p id="changelogDesc">这一版把每一块知识点的「本区随手练」统一成同一套样式；点刷新、太简单、太难换题，再也不会撞到做过的题。</p>
       </div>
     </div>
     <div class="cl-body">
       <div class="cl-sec">
         <div class="cl-sec-t">本次更新</div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>鲸鱼娘贴纸 03 换新</b>：改成透明背景抠图版（196×420），边缘更干净，贴在哪都不带底色。</div></div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>暗色学习卡插画降亮</b>：新增柔光滤镜，减少高光与眩光，和「渊海夜」夜景更协调。</div></div>
-        <div class="cl-item"><span class="cl-tag tune">调整</span><div class="cl-txt"><b>离线缓存升级</b>：Service Worker 升至 v33，贴纸与夜景主视觉一并刷新。</div></div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>暗色卡片与进度条精修</b>：进度条用主题色渐变，悬停/按下有轻反馈，悬浮按钮柔影。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>所有「本区随手练」统一样式</b>：高一到高三、专题页与实验区全部对齐真题闯关——来源标签、题目名、难度胶囊、Lx/7 等级点、单行题干和按钮一模一样。</div></div>
+        <div class="cl-item"><span class="cl-tag add">新增</span><div class="cl-txt"><b>来源标签与难度等级点</b>：新增、改编、真题、模拟、变式、原创一眼看清，Lx/7 难度点一眼看懂。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>换题不再重复</b>：点「刷新题 / 太简单了 / 太难了」只抽没出过的题；本区抽完自动扩到全题库继续找。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>碰到旧题也当新题练</b>：整轮抽完就清空记录、开新一轮；换出来的题一律回到「还没答」状态，选项和提示重新来。</div></div>
+        <div class="cl-item"><span class="cl-tag tune">调整</span><div class="cl-txt"><b>离线缓存升级</b>：Service Worker 升至 v36，打开即是最新版。</div></div>
       </div>
       <div class="cl-sec">
         <div class="cl-sec-t">同期上线</div>
         <div class="cl-item"><span class="cl-tag add">新增</span><div class="cl-txt"><b>高一三角函数 + 高二导函数</b>：6 个互动实验、30 道白话详解题，两个年级分开排。</div></div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>题库与随手练</b>：统一题库 110 题；本区随手练样式一致、刷新题不重复；暗色夜景主视觉「渊海夜」。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>统一题库 110 题</b>：每周静态更新，配详细解析；暗色夜景主视觉「渊海夜」，鲸鱼娘贴纸均已抠图。</div></div>
       </div>
     </div>
     <div class="guidefoot">
@@ -3639,7 +3642,7 @@ function extreme(f, p, q) {
 /* ================= 全局状态 ================= */
 const LEARNING_MODULES = ['m1', 'm2', 'm3', 'm4', 'm5', 'm6', 'm9', 'm10', 'm11'];
 let QUIZ_TOTAL = 12;
-const APP_VER = '2026.12.27.2';
+const APP_VER = '2026.12.27.4';
 const state = {
   visited: store.get('visited', []),
   history: (function () {
@@ -6378,6 +6381,21 @@ function bankInit() {
     if (b2) b2.addEventListener('click', function () { gmOpenBank(m, true); });
   }
 
+  /* 统一到「真题闯关」样式：由来源提炼 tag、由难度映射等级点 */
+  function bankTagOf(q) {
+    const s = String(q.source || '');
+    if (s.indexOf('改编') >= 0) return { c: 'adapt', t: '改编' };
+    if (s.indexOf('真题') >= 0) return { c: 'real', t: '真题' };
+    if (s.indexOf('模拟') >= 0) return { c: 'mock', t: '模拟' };
+    if (s.indexOf('变式') >= 0) return { c: 'variant', t: '变式' };
+    if (s.indexOf('新增') >= 0) return { c: 'added', t: '新增' };
+    return { c: 'added', t: '原创' };
+  }
+  function bankLvlOf(q) {
+    const d = q.diff || 2;
+    const L = d <= 1 ? 2 : d <= 2 ? 4 : d <= 3 ? 6 : 7;
+    return '<span class="lvldots">' + [1, 2, 3, 4, 5, 6, 7].map(function (i) { return '<i class="' + (i <= L ? 'on' : '') + '"></i>'; }).join('') + '</span><b>L' + L + '</b><span class="muted">/7</span>';
+  }
   /* ---------- 本区随手练：直接复用统一题库里匹配本专题的题 ---------- */
   const GMQ = { };
   function gmQuizList(m) {
@@ -6413,24 +6431,22 @@ function bankInit() {
     const rec = bankAns[q.uid] || { };
     const revealed = !!(rec.submitted || rec.revealed);
     const d = BANK_DIFFS.filter(function (x) { return x[0] === q.diff; })[0] || BANK_DIFFS[1];
-    const gCls = q.grade === '高一' ? 'g1' : q.grade === '高二' ? 'g2' : 'g3';
     const isChoice = q.type === 'single' || q.type === 'multi';
-    const stat = bankStatusOf(q);
+    const tg = bankTagOf(q);
     host.innerHTML = `
       <div class="gm-quizhead">
-        <h3><span class="dot"></span>本区随手练 <span class="gm-cnt">共 ${st.order.length} 题</span></h3>
+        <h3><span class="dot"></span>本区随手练 <span class="muted" style="font-size:11.5px;font-weight:400">（本区共 ${st.order.length} 道，学完上面的实验就来两道）</span></h3>
         <span class="muted gm-quizprog">第 ${st.i + 1} / ${st.order.length} 题</span>
       </div>
       <div class="gm-qcard">
         <div class="qmeta">
-          <span class="bq-grade ${gCls}">${q.grade}</span>
-          <span class="muted" style="font-size:11.5px">${bankChapterName(q.chapter)}</span>
+          <span class="tag ${tg.c}">${tg.t}</span>
+          <span class="muted gm-qtopic" style="font-size:11.5px">${q.topic}</span>
           <span class="lv ${d[2]}">${d[1]}</span>
-          <span class="bq-type">${bankTypeLabel(q.type)}</span>
-          ${stat}
+          <span class="lvlchip" title="本题难度">${bankLvlOf(q)}</span>
           <span class="muted" style="font-size:11.5px;margin-left:auto">第 ${st.i + 1} / ${st.order.length} 题</span>
         </div>
-        <div class="stem" style="margin:8px 0 12px">${q.topic ? '<b class="gm-qtopic">' + q.topic + '</b><br>' : ''}${q.stem}${q.ask ? `<div class="bq-ask">${q.ask}</div>` : ''}</div>
+        <div class="stem" style="margin:8px 0 12px">${q.stem}${q.ask ? `<div class="bq-ask">${q.ask}</div>` : ''}</div>
         <div class="opts">${isChoice ? bankOptionsHTML(q, rec) : bankRevealHTML(q, rec)}</div>
         ${hintHTML('gm-' + m.id + '-' + q.uid, q)}
         ${revealed ? (bankAnswerHTML(q, rec) + bankAnalysisHTML(q)) : ''}
@@ -6467,16 +6483,23 @@ function bankInit() {
         const v = nav.getAttribute('data-gmq');
         if (v === 'rf') {
           // 刷新题：只从「从未出现过」的题里抽，绝不重复；
-          // 本专题 → 同年级 → 全库逐级扩大；全库都见过才清空 seen 重开一轮。
+          // 本专题 → 同年级 → 全库逐级扩大；全库都见过才清空 seen 重开一轮，
+          // 并清空本区作答，让重开的那一轮回到「还没答题」的状态。
           const pickPool = [];
           const pushUniq = function (arr) { arr.forEach(function (x) { if (!st.seen[x.uid]) pickPool.push(x); }); };
           pushUniq(list);
           if (!pickPool.length) pushUniq(BANK_LIST);
-          if (!pickPool.length) { st.seen = { }; st.touch = { }; pushUniq(list); }
+          if (!pickPool.length) {
+            st.seen = { }; st.touch = { };
+            list.forEach(function (x) { delete bankAns[x.uid]; });
+            bankSaveAns();
+            pushUniq(list);
+          }
           if (!pickPool.length) return;
           st.touch = st.touch || { };
           pickPool.sort(function (a, b) { return (st.touch[a.uid] || 0) - (st.touch[b.uid] || 0); });
           const pick = pickPool[0];
+          if (bankAns[pick.uid]) { delete bankAns[pick.uid]; bankSaveAns(); }
           st.seen[pick.uid] = 1;
           st.touch[pick.uid] = (st.touch[pick.uid] || 0) + 1;
           st.order = [pick.uid].concat(st.order.filter(function (uid) { return uid !== pick.uid; }));
@@ -6593,8 +6616,9 @@ function bankInit() {
     const pref = st.pref;
     const pool = list.slice().sort(function (a, b) { return pref >= 0 ? (b.diff - a.diff) : (a.diff - b.diff); });
     let pick = pool.filter(function (x) { return !st.seen[x.uid]; })[0];
-    if (!pick) pick = pool[0];
+    if (!pick) { st.seen = { }; list.forEach(function (x) { delete bankAns[x.uid]; }); bankSaveAns(); pick = pool[0]; }
     if (pick) {
+      if (bankAns[pick.uid]) { delete bankAns[pick.uid]; bankSaveAns(); }
       st.seen[pick.uid] = 1;
       st.order = [pick.uid].concat(st.order.filter(function (uid) { return uid !== pick.uid; }));
       st.i = 0;
@@ -8949,26 +8973,41 @@ function mountQuiz(host, ids, onChange) {
     $$('[data-sum]', host).forEach(b => b.addEventListener('click', () => showSummaryModal()));
     $$('[data-lvl]', host).forEach(b => b.addEventListener('click', () => {
       const k = b.dataset.lvl;
-      if (k === 'up') { claimEasy(); list = orderIds(ids); render(); }
-      else if (k === 'down') { claimHard(); list = orderIds(ids); render(); }
-      else if (k === 'rf') refreshLocal();
+      if (k === 'up' || k === 'down') {
+        if (k === 'up') claimEasy(); else claimHard();
+        list = orderIds(ids);
+        const p = pickFresh();
+        if (list.indexOf(p) < 0) list.push(p);
+        i = list.indexOf(p); if (i < 0) i = 0;
+        render();
+      } else if (k === 'rf') refreshLocal();
     }));
     $$('[data-n]', host).forEach(b => b.addEventListener('click', () => {
       i = (i + (+b.dataset.n) + list.length) % list.length; render();
     }));
   }
   host.__qrender = render;   // 供重置进度后原地刷新本区小测
-  function refreshLocal() {
-    // 刷新题：只换「还没出现过」的题，绝不重复；本区刷完就扩到全部题目
+  function resetQ(qid) {
+    if (state.quiz[qid] != null) { delete state.quiz[qid]; try { store.set('quiz2', state.quiz); } catch (e) { } }
+    if (ANS_AT['q' + qid] != null) delete ANS_AT['q' + qid];
+  }
+  function pickFresh() {
+    // 只从「还没出现过」的题里抽；本区抽完扩到全部题目；全抽完清空 seen 与本区作答重开一轮；
+    // 抽到的题若已作答，一并重置为未作答。
     let pool = list.filter(function (id) { return !seen.has(id); });
     if (!pool.length) {
-      const extra = [];
-      for (let k = 0; k < QS.length; k++) { if (!seen.has(k) && list.indexOf(k) < 0) extra.push(k); }
-      if (extra.length) { list = list.concat(shuffleArr(extra)); pool = list.filter(function (id) { return !seen.has(id); }); }
+      for (let k = 0; k < QS.length; k++) { if (!seen.has(k) && list.indexOf(k) < 0) pool.push(k); }
+      if (!pool.length) { seen.clear(); ids.forEach(resetQ); pool = list.slice(); }
     }
-    if (!pool.length) { seen.clear(); pool = list.slice(); }
     shuffleArr(pool);
-    i = list.indexOf(pool[0]);
+    const pick = pool[0];
+    resetQ(pick);
+    return pick;
+  }
+  function refreshLocal() {
+    const pick = pickFresh();
+    if (list.indexOf(pick) < 0) list.push(pick);
+    i = list.indexOf(pick);
     if (i < 0) i = 0;
     render();
   }
