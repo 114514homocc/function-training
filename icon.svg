@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="函数实验室鲸鱼图标">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff7ff"/><stop offset=".48" stop-color="#a9dcff"/><stop offset="1" stop-color="#b9c7ff"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54c5f4"/><stop offset="1" stop-color="#3d79d4"/></linearGradient>
+  <linearGradient id="curve" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#25b8ee"/><stop offset="1" stop-color="#8c82f4"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#326fae" flood-opacity=".22"/></filter>
+</defs>
+<rect x="12" y="12" width="488" height="488" rx="128" fill="url(#bg)"/>
+<circle cx="390" cy="112" r="24" fill="#fff" opacity=".62"/><circle cx="423" cy="155" r="10" fill="#fff" opacity=".72"/><circle cx="105" cy="130" r="12" fill="#fff" opacity=".65"/>
+<path d="M65 375 C115 330 155 414 205 366 S294 325 344 368 S415 395 456 350" fill="none" stroke="#eafaff" stroke-width="15" stroke-linecap="round" opacity=".85"/>
+<path d="M76 403 C135 374 151 437 213 402 S312 369 365 406 S423 418 449 397" fill="none" stroke="#6cccf4" stroke-width="9" stroke-linecap="round" opacity=".82"/>
+<g filter="url(#shadow)">
+  <path d="M85 273 C105 207 172 169 246 186 C288 196 323 222 349 254 C381 254 407 234 423 210 L443 218 C438 256 416 284 383 306 C356 324 326 332 286 332 H202 C155 332 116 313 95 284 L64 302 L75 254 Z" fill="url(#sea)" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M178 189 C151 154 161 123 183 108 C210 135 218 158 209 194 Z" fill="#5db9ef" stroke="#fff" stroke-width="6"/>
+  <path d="M130 306 C155 344 191 361 231 360 L185 373 C155 371 133 351 119 326 Z" fill="#3e8cd7"/>
+  <path d="M259 191 C287 165 322 167 344 188 C331 213 303 228 272 227 Z" fill="#8adfff" opacity=".94"/>
+  <circle cx="353" cy="251" r="9" fill="#133d6e"/><circle cx="356" cy="248" r="2.8" fill="#fff"/>
+  <path d="M370 274 Q392 286 409 265" fill="none" stroke="#123e70" stroke-width="7" stroke-linecap="round"/>
+</g>
+<path d="M114 154 C143 126 163 142 185 157 S231 206 258 167 S317 121 351 157" fill="none" stroke="url(#curve)" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+<circle cx="258" cy="167" r="12" fill="#ffd47c" stroke="#fff" stroke-width="5"/>
+<path d="M406 83 l9 20 20 8-20 9-9 20-8-20-20-9 20-8z" fill="#fff" opacity=".9"/>
+</svg>

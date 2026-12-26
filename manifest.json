@@ -1,0 +1,61 @@
+{
+  "id": "./",
+  "name": "函数实验室 · 高一数学必修一",
+  "short_name": "函数实验室",
+  "description": "必修一函数互动实验室：海洋蓝视觉、鲸鱼娘助教、9 个可交互实验、42 道题型分步解析、知识地图与速查表。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "any",
+  "background_color": "#eef6ff",
+  "theme_color": "#3aa7e0",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "真题闯关",
+      "short_name": "真题",
+      "url": "./#quiz"
+    },
+    {
+      "name": "速查表",
+      "short_name": "速查",
+      "url": "./#ref"
+    }
+  ]
+}
