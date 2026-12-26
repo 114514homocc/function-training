@@ -26,3 +26,4 @@ python -m http.server 8000
 - `bank/tools/publish-week.mjs`：周包发布辅助脚本。
 
 页面会优先读取 `bank/manifest.json` 和对应周包；离线或远程数据不可用时，使用 `index.html` 内置题库快照。
+累累累累累，肝不动了
