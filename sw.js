@@ -1,8 +1,8 @@
-﻿/* 函数实验室 · Service Worker（离线可用 + 可安装）
+/* 函数实验室 · Service Worker（离线可用 + 可安装）
    HTML 采用「网络优先」，保证改动后刷新即生效；静态资源「缓存优先」。 */
-const CACHE = 'flab-whale-ocean-v19-grade';
+const CACHE = 'flab-whale-ocean-v31-github-ready';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './whale-mark.svg',
-  './whale-avatar.jpg', './whale-card.jpg', './whale-banner.jpg', './whale-lie.jpg', './support.png',
+  './whale-avatar.jpg', './whale-card.jpg', './whale-banner.jpg', './whale-banner-dark.jpg', './whale-lie.jpg', './support.png',
   "./whale-chibi-1.png", "./whale-chibi-2.png", "./whale-chibi-3.png", "./whale-chibi-4.png",
   "./whale-sticker-01.png", "./whale-sticker-02.png", "./whale-sticker-03.png", "./whale-sticker-04.png",
   "./whale-sticker-05.png", "./whale-sticker-06.png", "./whale-sticker-07.png", "./whale-sticker-08.png"

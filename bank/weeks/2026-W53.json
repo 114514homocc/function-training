@@ -1,0 +1,906 @@
+{
+ "schema": 1,
+ "week": "2026-W53",
+ "updated": "2026-12-26",
+ "note": "高一新增「三角函数」整章：4 个互动实验 + 20 道白话详解题（弧度与任意角、单位圆定义、诱导公式、图象性质、y=Asin(ωx+φ)、同角关系）。",
+ "items": [
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-01",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "弧度与任意角"
+    ],
+    "topic": "角度化成弧度（120°）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "把 <span class=\"m\">120°</span> 化成弧度，是多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "度数是「把一圈分成 360 小格」，弧度是「用半径这根小棍去绕圆周」。换算就记一句：<span class=\"m\">度 × π ÷ 180</span>。像做乘法题一样代进去就好。",
+     "steps": [
+      "拿出公式：<span class=\"m\">弧度 = 角度 × π / 180</span>。",
+      "把 120 放进去：<span class=\"m\">120 × π / 180</span>。",
+      "120 和 180 都能除以 60，剩下 <span class=\"m\">2/3</span>，所以是 <span class=\"m\">2π/3</span>。"
+     ],
+     "keys": [
+      "一圈 <span class=\"m\">360° = 2π</span>，半圈 <span class=\"m\">180° = π</span>。",
+      "换算口诀：度 × π ÷ 180；弧度 × 180 ÷ π。"
+     ],
+     "pit": [
+      "别把 180 和 360 弄反：半圈才是 π，一整圈是 2π。",
+      "约分时 120/180 是 2/3，不是 3/2。"
+     ],
+     "fin": "正确答案：<span class=\"m\">2π/3</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">π/3</span>",
+     "<span class=\"m\">2π/3</span>",
+     "<span class=\"m\">3π/4</span>",
+     "<span class=\"m\">5π/6</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "π/3 是 60°，不是 120°；半圈 180° 才对应 π，120° 比半圈小一点但比 60° 大。",
+     "2": "3π/4 是 135°；约分 120/180 时别算错。",
+     "3": "5π/6 是 150°；分子分母同时除以 60 才对。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-02",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "弧度与任意角"
+    ],
+    "topic": "终边相同的角（负角）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "和 <span class=\"m\">−60°</span> 终边相同的角里，落在 <span class=\"m\">0° ~ 360°</span> 之间的是哪一个？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "负号就是「往顺时针转」。从 3 点钟往回退 60°，等于往上（逆时针）转了整整一圈再减 60°。转满一圈会回到原地，所以加一圈 <span class=\"m\">360°</span> 就好。",
+     "steps": [
+      "「终边相同」＝转完后停在钟面上同一条射线上，可以多加或少加整圈 <span class=\"m\">360°</span>。",
+      "写式子：<span class=\"m\">−60° + 360° = 300°</span>。",
+      "300° 正好落在 0° 到 360° 之间，就是它。"
+     ],
+     "keys": [
+      "终边相同的角：<span class=\"m\">β = α + k·360°</span>（k 是整数）；用弧度写就是 <span class=\"m\">β = α + 2kπ</span>。"
+     ],
+     "pit": [
+      "别把 −60° 直接当成 60°：顺时针和逆时针方向相反，60° 在右上，−60° 在右下。"
+     ],
+     "fin": "正确答案：<span class=\"m\">300°</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">60°</span>",
+     "<span class=\"m\">120°</span>",
+     "<span class=\"m\">240°</span>",
+     "<span class=\"m\">300°</span>"
+    ],
+    "ans": 3,
+    "diag": {
+     "0": "60° 是逆时针转，和 −60°（顺时针转）上下对称，不是同一条终边。",
+     "1": "120° 在第二格（左上），离 −60° 差得远。",
+     "2": "240° 在第三格（左下），−60° 在第四格（右下）。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-03",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "fill",
+    "kps": [
+     "弧度与任意角"
+    ],
+    "topic": "弧长公式（半径 2、1 弧度）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "一个圆的半径是 <span class=\"m\">2</span>，圆心角是 <span class=\"m\">1 弧度</span>，它对着的那段弧有多长？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "「1 弧度」的意思特别乖：就是「弧长正好等于 1 根半径」。半径是 2，那这段弧就是 2 那么长。也可以用公式算一遍。",
+     "steps": [
+      "记住弧长公式：<span class=\"m\">l = |α| · r</span>（α 要用弧度，不是度）。",
+      "代进去：<span class=\"m\">l = 1 × 2 = 2</span>。",
+      "检查：1 弧度本来就表示「弧长 = 半径」，半径 2，答案 2，对上了。"
+     ],
+     "keys": [
+      "弧度定义：弧长和半径一样长时，圆心角就是 1 弧度。",
+      "弧长 <span class=\"m\">l = |α|r</span>，扇形面积 <span class=\"m\">S = (1/2)|α|r²</span>。"
+     ],
+     "pit": [
+      "公式里的 α 必须是弧度；如果题目给的是度，先乘 π ÷ 180 换算。"
+     ],
+     "fin": "正确答案：<span class=\"m\">2</span>。"
+    },
+    "since": "2026-W53"
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-04",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "三角函数定义与象限符号"
+    ],
+    "topic": "特殊角求值（sin 120°）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">sin 120°</span> 等于多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "120° 过了 90° 一点点，落在钟面<b>左上那一格</b>（第 2 格）。sin 看的是<b>高度</b>，上面就是正的；高度和 60° 一样，所以是 √3/2。",
+     "steps": [
+      "先定格子：90° < 120° < 180°，在第 2 格，sin 是正数（排除负的）。",
+      "照 y 轴镜子：<span class=\"m\">sin(180° − 60°) = sin 60°</span>，120° = 180° − 60°。",
+      "记住特殊角：<span class=\"m\">sin 60° = √3/2</span>，所以 <span class=\"m\">sin 120° = √3/2</span>。"
+     ],
+     "keys": [
+      "特殊角 sin：<span class=\"m\">30° → 1/2，45° → √2/2，60° → √3/2</span>。",
+      "第 1、2 格 sin 为正；第 3、4 格 sin 为负。"
+     ],
+     "pit": [
+      "别把 sin 60° 和 cos 60° 记混：cos 60° 才是 1/2。",
+      "120° 在第 2 格，sin 不会是负数。"
+     ],
+     "fin": "正确答案：<span class=\"m\">√3/2</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">1/2</span>",
+     "<span class=\"m\">−1/2</span>",
+     "<span class=\"m\">√3/2</span>",
+     "<span class=\"m\">−√3/2</span>"
+    ],
+    "ans": 2,
+    "diag": {
+     "0": "1/2 是 sin 30° 或 cos 60°，不是 sin 120°。",
+     "1": "120° 在钟面上半边，高度是正的，不该带负号。",
+     "3": "符号错了：第 2 格 sin 是正数，不是负数。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-05",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "三角函数定义与象限符号"
+    ],
+    "topic": "特殊角求值（cos 210°）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">cos 210°</span> 等于多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "210° 比半圈 180° 多 30°，落在钟面<b>左下那一格</b>（第 3 格）。cos 看的是<b>往右多少</b>，左边就是负的；宽窄和 30° 一样。",
+     "steps": [
+      "先定格子：180° < 210° < 270°，在第 3 格，cos 是负数。",
+      "转半圈再照镜子：<span class=\"m\">cos(180° + 30°) = −cos 30°</span>。",
+      "特殊角 <span class=\"m\">cos 30° = √3/2</span>，所以答案是 <span class=\"m\">−√3/2</span>。"
+     ],
+     "keys": [
+      "cos 是横坐标：右边正、左边负。",
+      "<span class=\"m\">cos(π + α) = −cos α</span>，<span class=\"m\">cos 30° = √3/2</span>。"
+     ],
+     "pit": [
+      "最容易错的是丢负号：210° 在左边，cos 一定是负的。"
+     ],
+     "fin": "正确答案：<span class=\"m\">−√3/2</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">√3/2</span>",
+     "<span class=\"m\">−√3/2</span>",
+     "<span class=\"m\">1/2</span>",
+     "<span class=\"m\">−1/2</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "丢了负号：210° 在左半边，横坐标 cos 是负的。",
+     "2": "1/2 是 cos 60°；210° 离 180° 只多 30°，不是 60°。",
+     "3": "−1/2 是 −cos 60°；本题转过半圈后只多转了 30°。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-06",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "三角函数定义与象限符号"
+    ],
+    "topic": "终边上一点求 sin",
+    "source": "本周新增 · 2026-W53",
+    "stem": "点 <span class=\"m\">P(−3, 4)</span> 在角 <span class=\"m\">α</span> 的终边上，求 <span class=\"m\">sin α</span>。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "把点 P 当成钟面上的一个位置：往左 3 格、往上 4 格。先算它离中心有多远（斜边），再用「高度 ÷ 斜边」就是 sin。这就是一个 3-4-5 的直角三角形。",
+     "steps": [
+      "算离中心的距离：<span class=\"m\">r = √((−3)² + 4²) = √(9+16) = 5</span>。",
+      "sin 看高度：<span class=\"m\">sin α = y / r = 4 / 5</span>。",
+      "顺便看一眼格子：x 负、y 正，在第 2 格，sin 是正的，4/5 正好为正，对得上。"
+     ],
+     "keys": [
+      "终边上一点 <span class=\"m\">(x, y)</span>，离原点 <span class=\"m\">r = √(x²+y²)</span>。",
+      "<span class=\"m\">sin α = y/r</span>，<span class=\"m\">cos α = x/r</span>，<span class=\"m\">tan α = y/x</span>。"
+     ],
+     "pit": [
+      "别把 x 和 y 用反：sin 管<b>高（y）</b>，cos 管<b>左右（x）</b>。",
+      "r 永远取正数，不能带负号。"
+     ],
+     "fin": "正确答案：<span class=\"m\">4/5</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">3/5</span>",
+     "<span class=\"m\">−3/5</span>",
+     "<span class=\"m\">4/5</span>",
+     "<span class=\"m\">−4/5</span>"
+    ],
+    "ans": 2,
+    "diag": {
+     "0": "3/5 是 cos 的绝对值；sin 要看纵坐标 y = 4。",
+     "1": "把左右和上下弄反了，而且第 2 格 sin 是正的。",
+     "3": "符号错了：P 在第 2 格（上方），高度 y = 4 是正数。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-07",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "multi",
+    "kps": [
+     "三角函数定义与象限符号"
+    ],
+    "topic": "由 sin、cos 正负判断象限（多选）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">sin α < 0</span> 且 <span class=\"m\">cos α > 0</span>，下面说法正确的是哪些？（多选）",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "把两个条件翻译成钟面方位：sin < 0 表示<b>在下半边</b>，cos > 0 表示<b>在右半边</b>。又下又右，就是第 4 格。再一条条检查选项。",
+     "steps": [
+      "先找格子：下半边 + 右半边 = 第 4 格（右下）。",
+      "A：α 是第四象限角——对。",
+      "B：终边在 x 轴右边、y 轴下边——就是第 4 格，对。",
+      "C：<span class=\"m\">tan α = sin α / cos α</span>，负 ÷ 正 = 负，所以 tan α < 0，对。",
+      "D：<span class=\"m\">sin 2α = 2 sin α cos α</span>，负 × 正 = 负，所以 sin 2α < 0，不是 > 0，错。"
+     ],
+     "keys": [
+      "四个格子的符号：第 1 格（+,+）、第 2 格（−,+）、第 3 格（−,−）、第 4 格（+,−）——括号里依次是 cos、sin。",
+      "<span class=\"m\">tan = sin/cos</span>，<span class=\"m\">sin 2α = 2 sin α cos α</span>。"
+     ],
+     "pit": [
+      "别把「负 ÷ 正 = 负」算成正数。",
+      "多选题要逐项检查，不能只看一个条件就下结论。"
+     ],
+     "fin": "正确答案：<span class=\"m\">A、B、C</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "α 是第四象限角",
+     "终边落在 x 轴右侧、y 轴下方",
+     "<span class=\"m\">tan α < 0</span>",
+     "<span class=\"m\">sin 2α > 0</span>"
+    ],
+    "ans": [
+     0,
+     1,
+     2
+    ],
+    "diag": {
+     "3": "sin α 负、cos α 正，相乘再乘 2 还是负的，所以 sin 2α < 0。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-08",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "诱导公式"
+    ],
+    "topic": "诱导公式：sin(π − α)",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">sin α = 3/5</span>，求 <span class=\"m\">sin(π − α)</span>。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "π − α 就是「关于竖着的 y 轴照镜子」。照竖镜子的时候，<b>高度不变</b>，只是左右翻了个面。sin 看高度，所以 sin 也不变！",
+     "steps": [
+      "想图：把点 P 关于竖轴照镜子，得到 Q，它俩一样高。",
+      "所以 <span class=\"m\">sin(π − α) = sin α</span>（高度没变，正负号也不变）。",
+      "代入 <span class=\"m\">sin α = 3/5</span>，得 <span class=\"m\">3/5</span>。"
+     ],
+     "keys": [
+      "诱导公式记图不记表：<span class=\"m\">sin(π − α) = sin α</span>，<span class=\"m\">cos(π − α) = −cos α</span>。",
+      "竖轴照镜：上下不变、左右变。"
+     ],
+     "pit": [
+      "错加负号最常见：π − α 只是左右翻，高度没变，sin 不变号。"
+     ],
+     "fin": "正确答案：<span class=\"m\">3/5</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">3/5</span>",
+     "<span class=\"m\">−3/5</span>",
+     "<span class=\"m\">4/5</span>",
+     "<span class=\"m\">−4/5</span>"
+    ],
+    "ans": 0,
+    "diag": {
+     "1": "多加了负号：π − α 是关于竖轴照镜子，高度 sin 没有变。",
+     "2": "4/5 是 cos 的值（当 α 是锐角时），本题求的是 sin。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-09",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "诱导公式"
+    ],
+    "topic": "诱导公式：cos(π + α)",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">cos α = 1/3</span>，求 <span class=\"m\">cos(π + α)</span>。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "π + α 是「绕中心转半圈」。转半圈以后，点跑到对面去了：<b>左右翻面、上下也翻面</b>。cos 看左右，所以变号。",
+     "steps": [
+      "想图：P 转 180° 到对面，横坐标变成相反数。",
+      "所以 <span class=\"m\">cos(π + α) = −cos α</span>。",
+      "代入 <span class=\"m\">1/3</span>，得 <span class=\"m\">−1/3</span>。"
+     ],
+     "keys": [
+      "<span class=\"m\">sin(π + α) = −sin α</span>，<span class=\"m\">cos(π + α) = −cos α</span>，<span class=\"m\">tan(π + α) = tan α</span>。",
+      "转半圈：两个坐标都变号。"
+     ],
+     "pit": [
+      "别去算 √(1 − 1/9)：题目根本没问 sin，转半圈直接变号就行。"
+     ],
+     "fin": "正确答案：<span class=\"m\">−1/3</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">1/3</span>",
+     "<span class=\"m\">−1/3</span>",
+     "<span class=\"m\">2√2/3</span>",
+     "<span class=\"m\">−2√2/3</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "转半圈后 cos 要变号，不能照抄。",
+     "2": "这是 sin α 的大小，题目要的是 cos(π+α)，不用算 sin。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-10",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "诱导公式"
+    ],
+    "topic": "诱导公式：sin(3π/2 − α)",
+    "source": "本周新增 · 2026-W53",
+    "stem": "化简 <span class=\"m\">sin(3π/2 − α)</span>。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "3π/2 是 270°，是 90° 的<b>奇数倍</b>，所以 sin 和 cos 要<b>换名字</b>。再看符号：270° − α 把点甩到钟面下半边，高度是负的，所以前面加负号。",
+     "steps": [
+      "「奇变」：转的是 90° 的 3 倍（奇数），sin 改叫 cos。",
+      "「符号看象限」：把 α 当小锐角，3π/2 − α 落在第 3 格（左下），高度为负。",
+      "合起来：<span class=\"m\">sin(3π/2 − α) = −cos α</span>。也可用公式 sin(A−B) 展开验证：<span class=\"m\">sin(3π/2)cos α − cos(3π/2)sin α = −cos α</span>。"
+     ],
+     "keys": [
+      "口诀翻译：奇数倍 90° 就 sin↔cos 互换；偶数倍 90° 就名字不变。",
+      "<span class=\"m\">sin(3π/2 − α) = −cos α</span>，<span class=\"m\">cos(3π/2 − α) = −sin α</span>。"
+     ],
+     "pit": [
+      "两个坑一起躲：既要换名字（sin→cos），又要带负号，少一个就错。"
+     ],
+     "fin": "正确答案：<span class=\"m\">−cos α</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">cos α</span>",
+     "<span class=\"m\">−cos α</span>",
+     "<span class=\"m\">sin α</span>",
+     "<span class=\"m\">−sin α</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "名字换对了，但漏了负号：第 3 格高度是负的。",
+     "3": "符号对了，但 3π/2 是 90° 的奇数倍，sin 要换成 cos。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-11",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "同角关系与恒等变换"
+    ],
+    "topic": "同角关系求 cos",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">sin α = 3/5</span>，而且 <span class=\"m\">α</span> 是第一象限角，求 <span class=\"m\">cos α</span>。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "sin 是高度、cos 是左右，在半径 1 的圆上，它俩满足「宽² + 高² = 1」。知道高是 3/5，就把宽算出来；第一象限在右上，宽取正数。",
+     "steps": [
+      "写关系：<span class=\"m\">sin²α + cos²α = 1</span>。",
+      "代入：<span class=\"m\">cos²α = 1 − (3/5)² = 1 − 9/25 = 16/25</span>。",
+      "开方得 <span class=\"m\">±4/5</span>；因为 α 在第 1 格（右边），cos 取正的 <span class=\"m\">4/5</span>。"
+     ],
+     "keys": [
+      "最要紧的一条：<span class=\"m\">sin²α + cos²α = 1</span>（也就是 3-4-5 直角三角形）。",
+      "开方后正负号由象限决定。"
+     ],
+     "pit": [
+      "开方时直接写 4/5 容易丢掉「先看象限」这一步；若在别的象限可能要取负。"
+     ],
+     "fin": "正确答案：<span class=\"m\">4/5</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">3/5</span>",
+     "<span class=\"m\">−3/5</span>",
+     "<span class=\"m\">4/5</span>",
+     "<span class=\"m\">−4/5</span>"
+    ],
+    "ans": 2,
+    "diag": {
+     "0": "3/5 是 sin（高度），cos（左右）是 4/5。",
+     "3": "第 1 格在右边，横坐标 cos 应该是正数。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-12",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "fill",
+    "kps": [
+     "同角关系与恒等变换"
+    ],
+    "topic": "齐次式求值（tan α = 2）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">tan α = 2</span>，求 <span class=\"m\">(sin α + cos α) / (sin α − cos α)</span> 的值。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "这个式子上下都是 sin 和 cos 各一次，像「一锅同样的料」。把上下<b>同时除以 cos α</b>，sin÷cos 就变成 tan，剩下的全是 2，一下就算完。",
+     "steps": [
+      "上下同除以 <span class=\"m\">cos α</span>（tan α = 2 说明 cos α ≠ 0，能除）。",
+      "变成 <span class=\"m\">(tan α + 1) / (tan α − 1)</span>。",
+      "代 <span class=\"m\">tan α = 2</span>：<span class=\"m\">(2+1)/(2−1) = 3/1 = 3</span>。"
+     ],
+     "keys": [
+      "<span class=\"m\">tan α = sin α / cos α</span>。",
+      "分子分母同为「一次齐次」时，同除 cos α 最快。"
+     ],
+     "pit": [
+      "别去硬算 sin α 和 cos α 分别是多少，还得多判断象限，白绕弯。"
+     ],
+     "fin": "正确答案：<span class=\"m\">3</span>。"
+    },
+    "since": "2026-W53"
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-13",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "三角函数图象与性质"
+    ],
+    "topic": "sin x 的最小正周期",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">y = sin x</span> 的最小正周期是多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "周期就是「波浪走多远开始重复」。小圆点要转<b>满一整圈</b>，高度才会从头再来，一圈是 <span class=\"m\">2π</span>，所以 sin x 每过 <span class=\"m\">2π</span> 重复一次。",
+     "steps": [
+      "想象钟面：0° 高度 0，90° 到顶 1，180° 回 0，270° 到底 −1，360° 又回到 0。",
+      "从 0 到 360° 走完了一整个来回，对应弧度 <span class=\"m\">2π</span>。",
+      "所以最小正周期 <span class=\"m\">T = 2π</span>。"
+     ],
+     "keys": [
+      "<span class=\"m\">y = sin x</span> 和 <span class=\"m\">y = cos x</span> 的周期都是 <span class=\"m\">2π</span>。",
+      "周期 = 图像重复一次所需的横向长度。"
+     ],
+     "pit": [
+      "别和 tan x 混了：tan 转半圈就重复，周期是 π。"
+     ],
+     "fin": "正确答案：<span class=\"m\">2π</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">π/2</span>",
+     "<span class=\"m\">π</span>",
+     "<span class=\"m\">2π</span>",
+     "<span class=\"m\">4π</span>"
+    ],
+    "ans": 2,
+    "diag": {
+     "1": "π 只走了半圈，sin 从 0 变到 0 但方向反了，还没重复。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-14",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "三角函数图象与性质"
+    ],
+    "topic": "cos x 在 [0, π] 的单调性",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">y = cos x</span> 在区间 <span class=\"m\">[0, π]</span> 上是递增还是递减？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "cos 看的是「小圆点往右走了多少」。从 0° 到 180°，点从最右边 3 点钟一路走到最左边 9 点钟，<b>横坐标越来越小</b>，所以一路往下掉，是递减。",
+     "steps": [
+      "x = 0 时点在最右，<span class=\"m\">cos 0 = 1</span>（最大）。",
+      "x = π/2 时点在正上，<span class=\"m\">cos(π/2) = 0</span>。",
+      "x = π 时点在最左，<span class=\"m\">cos π = −1</span>（最小）。",
+      "1 → 0 → −1 一直变小，所以是单调递减。"
+     ],
+     "keys": [
+      "cos x 在 <span class=\"m\">[0, π]</span> 上递减，在 <span class=\"m\">[π, 2π]</span> 上递增。",
+      "单调看「从左到右图像是爬坡还是溜坡」。"
+     ],
+     "pit": [
+      "别拿 sin 的记忆套 cos：sin 在 [0, π/2] 是往上爬，cos 却是从 1 往下掉。"
+     ],
+     "fin": "正确答案：单调递减。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "单调递增",
+     "单调递减",
+     "先减后增",
+     "先增后减"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "cos 0 = 1、cos π = −1，从 1 变到 −1 是变小，不是变大。",
+     "2": "在 [0, π] 上没回头：1 → 0 → −1 一直往下。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-15",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "multi",
+    "kps": [
+     "三角函数图象与性质"
+    ],
+    "topic": "tan x 的性质判断（多选）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "关于 <span class=\"m\">y = tan x</span>，下面说法正确的是哪些？（多选）",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "tan 是「高度 ÷ 左右」，它每转<b>半圈</b>图像就重来一遍；在每一小段里越往右越陡；转到 90° 时站直了（左右为 0），除不了，所以那里断开。",
+     "steps": [
+      "A：周期是 <span class=\"m\">π</span>——对，转半圈就重复。",
+      "B：在 <span class=\"m\">(0, π/2)</span> 上递增——对，这段一直往上冲。",
+      "C：在 <span class=\"m\">x = π/2</span> 处没有定义——对，<span class=\"m\">cos(π/2)=0</span>，分母为 0。",
+      "D：图像关于 y 轴对称——错，<span class=\"m\">tan(−x) = −tan x</span>，它是关于<b>原点</b>对称（奇函数）。"
+     ],
+     "keys": [
+      "tan 的周期 <span class=\"m\">T = π</span>，定义域 <span class=\"m\">x ≠ π/2 + kπ</span>。",
+      "<span class=\"m\">tan(−x) = −tan x</span>，是奇函数，不是偶函数。"
+     ],
+     "pit": [
+      "写 tan 的单调区间时不能跨过「墙」<span class=\"m\">π/2 + kπ</span>，比如不能说「在 (0, π) 上递增」。"
+     ],
+     "fin": "正确答案：<span class=\"m\">A、B、C</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "最小正周期是 <span class=\"m\">π</span>",
+     "在 <span class=\"m\">(0, π/2)</span> 上单调递增",
+     "<span class=\"m\">x = π/2</span> 处无定义",
+     "图像关于 y 轴对称"
+    ],
+    "ans": [
+     0,
+     1,
+     2
+    ],
+    "diag": {
+     "3": "tan 是奇函数，关于原点转 180° 重合，不是照 y 轴镜子重合。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-16",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "三角函数图象与性质"
+    ],
+    "topic": "解简单三角不等式 sin x ≥ 1/2",
+    "source": "本周新增 · 2026-W53",
+    "stem": "在 <span class=\"m\">[0, 2π]</span> 上，满足 <span class=\"m\">sin x ≥ 1/2</span> 的 <span class=\"m\">x</span> 范围是哪一个？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "sin 是「高度」。在一整圈里，高度达到 <span class=\"m\">1/2</span> 的地方是 <span class=\"m\">π/6</span>（30°）和 <span class=\"m\">5π/6</span>（150°）；这两点之间波浪都在 <span class=\"m\">1/2</span> 这条线以上（含端点）。",
+     "steps": [
+      "先找边界：<span class=\"m\">sin x = 1/2</span> 在 <span class=\"m\">[0, 2π]</span> 的解是 <span class=\"m\">x = π/6</span> 和 <span class=\"m\">x = 5π/6</span>。",
+      "看图像：从 π/6 爬上去、过顶点、再落到 5π/6，这一段高度都 ≥ 1/2。",
+      "带等号，两端都包含，所以是 <span class=\"m\">[π/6, 5π/6]</span>。"
+     ],
+     "keys": [
+      "特殊角：<span class=\"m\">sin(π/6) = 1/2</span>，<span class=\"m\">sin(5π/6) = 1/2</span>。",
+      "解三角不等式最稳的办法：先画波浪 + 画一条水平线，看哪一段在线上方。"
+     ],
+     "pit": [
+      "别只取 <span class=\"m\">[π/6, π/2]</span>：过了最高点往下落，一直到 5π/6 才掉到 1/2。",
+      "题目是「≥」，端点要包含（用方括号）。"
+     ],
+     "fin": "正确答案：<span class=\"m\">[π/6, 5π/6]</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">[0, π/3]</span>",
+     "<span class=\"m\">[π/6, 5π/6]</span>",
+     "<span class=\"m\">[π/3, 2π/3]</span>",
+     "<span class=\"m\">[π/6, π/2]</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "x = 0 时 sin 0 = 0 < 1/2，开头就不满足。",
+     "2": "π/3 时 sin = √3/2 确实够高，但 π/6 到 π/3 也满足，范围漏左了。",
+     "3": "只算了爬坡那段，忘了从最高点落下来到 5π/6 还满足。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-17",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 1,
+    "type": "single",
+    "kps": [
+     "y=Asin(ωx+φ)"
+    ],
+    "topic": "读振幅与周期（y = 3 sin 2x）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">y = 3 sin(2x)</span> 的振幅和最小正周期分别是多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "把式子想成一根橡皮筋：前面的 <b>3</b> 管高矮（振幅就是 3）；括号里 x 前面的 <b>2</b> 管挤密，波浪挤密一倍，周期就变成原来的一半。",
+     "steps": [
+      "振幅看最前面的系数：<span class=\"m\">|A| = |3| = 3</span>。",
+      "周期用公式：<span class=\"m\">T = 2π / |ω|</span>，这里 <span class=\"m\">ω = 2</span>。",
+      "算得 <span class=\"m\">T = 2π / 2 = π</span>。"
+     ],
+     "keys": [
+      "<span class=\"m\">y = A sin(ωx + φ)</span>：振幅 <span class=\"m\">|A|</span>，周期 <span class=\"m\">T = 2π/|ω|</span>，值域 <span class=\"m\">[−|A|, |A|]</span>。"
+     ],
+     "pit": [
+      "别把 ω = 2 直接当周期；ω 越大，波浪越挤，周期越<b>小</b>。"
+     ],
+     "fin": "正确答案：振幅 3，周期 <span class=\"m\">π</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "振幅 3，周期 <span class=\"m\">2π</span>",
+     "振幅 3，周期 <span class=\"m\">π</span>",
+     "振幅 2，周期 <span class=\"m\">π</span>",
+     "振幅 2，周期 <span class=\"m\">2π</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "周期忘了除以 ω = 2，波浪被挤密了，周期是 π 不是 2π。",
+     "2": "把 ω = 2 当成振幅了；振幅看最前面的 3。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-18",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "fill",
+    "kps": [
+     "y=Asin(ωx+φ)"
+    ],
+    "topic": "求周期（y = 2 sin(3x + π/6)）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "<span class=\"m\">y = 2 sin(3x + π/6)</span> 的最小正周期是多少？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "求周期只盯<b>括号里 x 前面的那个数</b> φ 也好、前面的 2 也好，都不影响周期。这里 x 前面是 3，波浪挤成 1/3，所以周期是 <span class=\"m\">2π ÷ 3</span>。",
+     "steps": [
+      "找出 <span class=\"m\">ω = 3</span>（x 前面的系数）。",
+      "代公式 <span class=\"m\">T = 2π / |ω| = 2π / 3</span>。",
+      "检查：<span class=\"m\">+ π/6</span> 只把波浪左右挪了挪，不改变一个波浪有多长，所以不用管它。"
+     ],
+     "keys": [
+      "<span class=\"m\">T = 2π / |ω|</span>；A 管高矮、k 管上下、φ 管左右，都不改周期。"
+     ],
+     "pit": [
+      "别被 <span class=\"m\">+ π/6</span> 吓住，也不必把它先提出来算周期。"
+     ],
+     "fin": "正确答案：<span class=\"m\">2π/3</span>。"
+    },
+    "since": "2026-W53"
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-19",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 2,
+    "type": "single",
+    "kps": [
+     "y=Asin(ωx+φ)"
+    ],
+    "topic": "图像左右平移（左加右减）",
+    "source": "本周新增 · 2026-W53",
+    "stem": "把 <span class=\"m\">y = sin x</span> 的图像<b>向左</b>平移 <span class=\"m\">π/3</span> 个单位，得到的解析式是哪一个？",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "往左挪，就是「更早出发」。记一句小孩话：<b>左加右减，加在 x 身上</b>。向左挪 π/3，就把括号里的 x 换成 <span class=\"m\">x + π/3</span>。",
+     "steps": [
+      "判断方向：向左 → 用「加」。",
+      "加在括号里面：<span class=\"m\">y = sin(x + π/3)</span>。",
+      "验一下：原来 x = 0 时到顶附近的位置，现在 x = −π/3 就到了，说明整条线确实往左挪了 π/3。"
+     ],
+     "keys": [
+      "平移口诀：<span class=\"m\">y = f(x)</span> 左移 a 得 <span class=\"m\">y = f(x + a)</span>，右移 a 得 <span class=\"m\">y = f(x − a)</span>。",
+      "整体外面加减是上下搬，括号里面加减是左右挪。"
+     ],
+     "pit": [
+      "最容易反：左移是<b>加</b>不是减；而且必须加在括号里，不是加在整个式子后面。"
+     ],
+     "fin": "正确答案：<span class=\"m\">y = sin(x + π/3)</span>。"
+    },
+    "since": "2026-W53",
+    "opts": [
+     "<span class=\"m\">y = sin(x − π/3)</span>",
+     "<span class=\"m\">y = sin(x + π/3)</span>",
+     "<span class=\"m\">y = sin x − π/3</span>",
+     "<span class=\"m\">y = sin x + π/3</span>"
+    ],
+    "ans": 1,
+    "diag": {
+     "0": "这是向右平移 π/3；向左要用「加」。",
+     "2": "这是整条线向下搬 π/3，不是左右挪。",
+     "3": "这是整条线向上搬 π/3，括号里没动。"
+    }
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w53-tri-20",
+    "grade": "高一",
+    "chapter": "g1-c6",
+    "diff": 3,
+    "type": "essay",
+    "kps": [
+     "y=Asin(ωx+φ)"
+    ],
+    "topic": "由最大值、周期和一点求解析式",
+    "source": "本周新增 · 2026-W53",
+    "stem": "已知 <span class=\"m\">y = A sin(ωx + φ)</span>（<span class=\"m\">A > 0, ω > 0, |φ| < π/2</span>）的最大值是 <span class=\"m\">2</span>，最小正周期是 <span class=\"m\">π</span>，而且图像过点 <span class=\"m\">(0, 1)</span>，求这个解析式。",
+    "ask": "",
+    "answer": "",
+    "an": {
+     "idea": "像拆四个旋钮一样一个一个来：最大值告诉你 A；周期告诉你 ω；过点 (0,1) 告诉你起步偏了多少 φ。一次只解一个未知数，就不难了。",
+     "steps": [
+      "第一步找 A：最大高度是 <span class=\"m\">|A|</span>，又 <span class=\"m\">A > 0</span>，所以 <span class=\"m\">A = 2</span>。",
+      "第二步找 ω：<span class=\"m\">T = 2π/ω = π</span>，所以 <span class=\"m\">ω = 2</span>。现在式子是 <span class=\"m\">y = 2 sin(2x + φ)</span>。",
+      "第三步找 φ：把点 (0, 1) 代进去，<span class=\"m\">2 sin φ = 1</span>，所以 <span class=\"m\">sin φ = 1/2</span>。",
+      "又 <span class=\"m\">|φ| < π/2</span>，在这个范围内 <span class=\"m\">sin φ = 1/2</span> 只对应 <span class=\"m\">φ = π/6</span>。",
+      "拼起来：<span class=\"m\">y = 2 sin(2x + π/6)</span>。"
+     ],
+     "keys": [
+      "最大值 <span class=\"m\">= |A|</span>（中线是 y = 0 时）。",
+      "周期 <span class=\"m\">T = 2π/|ω|</span>。",
+      "<span class=\"m\">sin φ = 1/2</span> 且 <span class=\"m\">|φ| < π/2</span> ⟹ <span class=\"m\">φ = π/6</span>。"
+     ],
+     "pit": [
+      "别忘了验 <span class=\"m\">|φ| < π/2</span> 这个限制，否则 sin φ = 1/2 会有两个答案（π/6 与 5π/6），要挑对那个。",
+      "代入点 (0, 1) 时是代 x = 0、y = 1，别把 ωx 漏掉。"
+     ],
+     "fin": "正确答案：<span class=\"m\">y = 2 sin(2x + π/6)</span>。"
+    },
+    "since": "2026-W53"
+   }
+  }
+ ]
+}

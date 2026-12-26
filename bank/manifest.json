@@ -1,226 +1,428 @@
 {
-  "schema": 1,
-  "title": "函数实验室 · 统一函数题库",
-  "current": "2026-W52",
-  "updated": "2026-12-26",
-  "note": "纯静态题库：页面打开时自动读取本 manifest，按周应用 weeks/ 下的新增/替换包；无需后端。",
-  "weeks": [
+ "schema": 1,
+ "title": "函数实验室 · 统一函数题库",
+ "current": "2026-W54",
+ "updated": "2026-12-26",
+ "note": "纯静态题库：页面打开时自动读取本 manifest，按周应用 weeks/ 下的新增/替换包；无需后端。",
+ "weeks": [
+  {
+   "week": "2026-W54",
+   "updated": "2026-12-26",
+   "kind": "weekly",
+   "note": "高二新增「导函数」2 个互动实验 + 10 道白话详解题（平均变化率、幂/三角/指对求导、乘积法则、由导函数符号读单调与极值）；与高一三角函数 W53 分开。",
+   "added": 10,
+   "replaced": 0,
+   "file": "weeks/2026-W54.json",
+   "items": [
     {
-      "week": "2026-W52",
-      "updated": "2026-12-26",
-      "kind": "weekly",
-      "note": "新增高三 e<sup>x</sup> − ax 零点求参、高二圆柱最省料 2 题；同时替换精修 1 题：三次函数多选题（补全符号表、极值与奇偶性验证）。",
-      "added": 2,
-      "replaced": 1,
-      "file": "weeks/2026-W52.json",
-      "items": [
-        {
-          "op": "add",
-          "uid": "w52-g3-zeros-02",
-          "title": "ex − ax 恰有两个零点求参数范围",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "w52-g2-cyl-02",
-          "title": "导数在实际最值中的应用：圆柱形有盖罐用料最省",
-          "grade": "高二"
-        },
-        {
-          "op": "replace",
-          "uid": "g2-cubic-01",
-          "title": "三次函数的单调性与极值（多选题）",
-          "grade": "高二"
-        }
-      ]
+     "op": "add",
+     "uid": "w54-der-01",
+     "title": "平均变化率（x² 从 1 到 1+h）",
+     "grade": "高二"
     },
     {
-      "week": "2026-W51",
-      "updated": "2026-12-19",
-      "kind": "weekly",
-      "note": "新增高二极值求参、高三抽象函数多选 2 题；同时替换精修 1 题：x<sup>2</sup>e<sup>−x</sup> 单调区间（补充符号表、恒正因式与减区间结论）。",
-      "added": 2,
-      "replaced": 1,
-      "file": "weeks/2026-W51.json",
-      "items": [
-        {
-          "op": "add",
-          "uid": "w51-g2-extrema-02",
-          "title": "由极大值与极小值之和求参数",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "w51-g3-abstract-02",
-          "title": "抽象函数的赋值、奇偶性与单调性（多选题）",
-          "grade": "高三"
-        },
-        {
-          "op": "replace",
-          "uid": "g2-mono-01",
-          "title": "用导数求单调区间（x2e−x）",
-          "grade": "高二"
-        }
-      ]
+     "op": "add",
+     "uid": "w54-der-02",
+     "title": "基本初等函数求导（x³）",
+     "grade": "高二"
     },
     {
-      "week": "2026-W50",
-      "updated": "2026-12-12",
-      "kind": "weekly",
-      "note": "新增高三 2 题：构造函数比大小（ln 1.02 / 0.02 / 0.02÷1.02）与 e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2 证明，强化「构造函数 + 二阶导」。",
-      "added": 2,
-      "replaced": 0,
-      "file": "weeks/2026-W50.json",
-      "items": [
-        {
-          "op": "add",
-          "uid": "w50-g3-cmp-02",
-          "title": "构造函数比较大小（ln 1.02、0.02、0.02/1.02）",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "w50-g3-ineq-02",
-          "title": "构造函数证明 ex &gt; 1 + x + x2/2",
-          "grade": "高三"
-        }
-      ]
+     "op": "add",
+     "uid": "w54-der-03",
+     "title": "三角函数求导（sin x）",
+     "grade": "高二"
     },
     {
-      "week": "2026-W49",
-      "updated": "2026-12-05",
-      "kind": "weekly",
-      "note": "新增高二 2 题：导数单调性（x e<sup>x</sup>）与闭区间最值（x ln x），补全「导数与单调性 / 极值最值」练习链。",
-      "added": 2,
-      "replaced": 0,
-      "file": "weeks/2026-W49.json",
-      "items": [
-        {
-          "op": "add",
-          "uid": "w49-g2-mono-02",
-          "title": "用导数求单调递减区间（x ex）",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "w49-g2-max-01",
-          "title": "闭区间上的最值（x ln x 在 [1/e, e]）",
-          "grade": "高二"
-        }
-      ]
+     "op": "add",
+     "uid": "w54-der-04",
+     "title": "指数函数求导（eˣ）",
+     "grade": "高二"
     },
     {
-      "week": "2026-W48",
-      "updated": "2026-11-28",
-      "kind": "base",
-      "note": "统一题库首版上线：整编既有 55 道真题/改编 + 新增 17 道（高一 2、高二 8、高三 7）；每题统一标注年级、章节、难度、题型与知识点。",
-      "added": 17,
-      "replaced": 0,
-      "file": null,
-      "items": [
-        {
-          "op": "add",
-          "uid": "g1-cmp-01",
-          "title": "指、对、幂比较大小（0 与 1 分界）",
-          "grade": "高一"
-        },
-        {
-          "op": "add",
-          "uid": "g1-zero-01",
-          "title": "零点存在定理定区间",
-          "grade": "高一"
-        },
-        {
-          "op": "add",
-          "uid": "g2-tangent-01",
-          "title": "曲线在某点处的切线方程",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-mono-01",
-          "title": "用导数求单调区间（x²e⁻ˣ）",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-param-01",
-          "title": "由极值点个数求参数范围",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-discuss-01",
-          "title": "含参函数单调区间讨论（ln x − ax）",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-seq-01",
-          "title": "等差数列前 n 项和的最值",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-ineq-01",
-          "title": "恒成立求参数范围",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-zeros-01",
-          "title": "由导数讨论函数零点个数",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g2-cubic-01",
-          "title": "三次函数的单调性与极值（多选）",
-          "grade": "高二"
-        },
-        {
-          "op": "add",
-          "uid": "g3-piece-01",
-          "title": "奇偶性 + 周期性 + 分段函数求值",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-cmp-01",
-          "title": "构造函数比较大小（ln 1.1 等）",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-ln-01",
-          "title": "函数性质综合 ln x − x + 1（多选）",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-paramzero-01",
-          "title": "分段函数零点个数求参数",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-exp-01",
-          "title": "eˣ − ax − 1 三问综合",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-shift-01",
-          "title": "极值点偏移证明 x₁ + x₂ > 2/e",
-          "grade": "高三"
-        },
-        {
-          "op": "add",
-          "uid": "g3-model-01",
-          "title": "二次函数模型：利润最大化",
-          "grade": "高三"
-        }
-      ]
+     "op": "add",
+     "uid": "w54-der-05",
+     "title": "对数函数求导（ln x 在 x=2）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w54-der-06",
+     "title": "乘积求导（x ln x）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w54-der-07",
+     "title": "由导函数符号找递增区间",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w54-der-08",
+     "title": "导函数换号判断极值",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w54-der-09",
+     "title": "导函数符号的含义（多选）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w54-der-10",
+     "title": "由导函数求单调区间与极值（x³ − 3x）",
+     "grade": "高二"
     }
-  ]
+   ]
+  },
+  {
+   "week": "2026-W53",
+   "updated": "2026-12-26",
+   "kind": "weekly",
+   "note": "高一新增「三角函数」整章：4 个互动实验 + 20 道白话详解题（弧度与任意角、单位圆定义、诱导公式、图象性质、y=Asin(ωx+φ)、同角关系）。",
+   "added": 20,
+   "replaced": 0,
+   "file": "weeks/2026-W53.json",
+   "items": [
+    {
+     "op": "add",
+     "uid": "w53-tri-01",
+     "title": "角度化成弧度（120°）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-02",
+     "title": "终边相同的角（负角）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-03",
+     "title": "弧长公式（半径 2、1 弧度）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-04",
+     "title": "特殊角求值（sin 120°）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-05",
+     "title": "特殊角求值（cos 210°）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-06",
+     "title": "终边上一点求 sin",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-07",
+     "title": "由 sin、cos 正负判断象限（多选）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-08",
+     "title": "诱导公式：sin(π − α)",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-09",
+     "title": "诱导公式：cos(π + α)",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-10",
+     "title": "诱导公式：sin(3π/2 − α)",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-11",
+     "title": "同角关系求 cos",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-12",
+     "title": "齐次式求值（tan α = 2）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-13",
+     "title": "sin x 的最小正周期",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-14",
+     "title": "cos x 在 [0, π] 的单调性",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-15",
+     "title": "tan x 的性质判断（多选）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-16",
+     "title": "解简单三角不等式 sin x ≥ 1/2",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-17",
+     "title": "读振幅与周期（y = 3 sin 2x）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-18",
+     "title": "求周期（y = 2 sin(3x + π/6)）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-19",
+     "title": "图像左右平移（左加右减）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "w53-tri-20",
+     "title": "由最大值、周期和一点求解析式",
+     "grade": "高一"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "updated": "2026-12-26",
+   "kind": "weekly",
+   "note": "新增高三 e<sup>x</sup> − ax 零点求参、高二圆柱最省料 2 题；同时替换精修 1 题：三次函数多选题（补全符号表、极值与奇偶性验证）。",
+   "added": 2,
+   "replaced": 1,
+   "file": "weeks/2026-W52.json",
+   "items": [
+    {
+     "op": "add",
+     "uid": "w52-g3-zeros-02",
+     "title": "ex − ax 恰有两个零点求参数范围",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "w52-g2-cyl-02",
+     "title": "导数在实际最值中的应用：圆柱形有盖罐用料最省",
+     "grade": "高二"
+    },
+    {
+     "op": "replace",
+     "uid": "g2-cubic-01",
+     "title": "三次函数的单调性与极值（多选题）",
+     "grade": "高二"
+    }
+   ]
+  },
+  {
+   "week": "2026-W51",
+   "updated": "2026-12-19",
+   "kind": "weekly",
+   "note": "新增高二极值求参、高三抽象函数多选 2 题；同时替换精修 1 题：x<sup>2</sup>e<sup>−x</sup> 单调区间（补充符号表、恒正因式与减区间结论）。",
+   "added": 2,
+   "replaced": 1,
+   "file": "weeks/2026-W51.json",
+   "items": [
+    {
+     "op": "add",
+     "uid": "w51-g2-extrema-02",
+     "title": "由极大值与极小值之和求参数",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w51-g3-abstract-02",
+     "title": "抽象函数的赋值、奇偶性与单调性（多选题）",
+     "grade": "高三"
+    },
+    {
+     "op": "replace",
+     "uid": "g2-mono-01",
+     "title": "用导数求单调区间（x2e−x）",
+     "grade": "高二"
+    }
+   ]
+  },
+  {
+   "week": "2026-W50",
+   "updated": "2026-12-12",
+   "kind": "weekly",
+   "note": "新增高三 2 题：构造函数比大小（ln 1.02 / 0.02 / 0.02÷1.02）与 e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2 证明，强化「构造函数 + 二阶导」。",
+   "added": 2,
+   "replaced": 0,
+   "file": "weeks/2026-W50.json",
+   "items": [
+    {
+     "op": "add",
+     "uid": "w50-g3-cmp-02",
+     "title": "构造函数比较大小（ln 1.02、0.02、0.02/1.02）",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "w50-g3-ineq-02",
+     "title": "构造函数证明 ex &gt; 1 + x + x2/2",
+     "grade": "高三"
+    }
+   ]
+  },
+  {
+   "week": "2026-W49",
+   "updated": "2026-12-05",
+   "kind": "weekly",
+   "note": "新增高二 2 题：导数单调性（x e<sup>x</sup>）与闭区间最值（x ln x），补全「导数与单调性 / 极值最值」练习链。",
+   "added": 2,
+   "replaced": 0,
+   "file": "weeks/2026-W49.json",
+   "items": [
+    {
+     "op": "add",
+     "uid": "w49-g2-mono-02",
+     "title": "用导数求单调递减区间（x ex）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "w49-g2-max-01",
+     "title": "闭区间上的最值（x ln x 在 [1/e, e]）",
+     "grade": "高二"
+    }
+   ]
+  },
+  {
+   "week": "2026-W48",
+   "updated": "2026-11-28",
+   "kind": "base",
+   "note": "统一题库首版上线：整编既有 55 道真题/改编 + 新增 17 道（高一 2、高二 8、高三 7）；每题统一标注年级、章节、难度、题型与知识点。",
+   "added": 17,
+   "replaced": 0,
+   "file": null,
+   "items": [
+    {
+     "op": "add",
+     "uid": "g1-cmp-01",
+     "title": "指、对、幂比较大小（0 与 1 分界）",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "g1-zero-01",
+     "title": "零点存在定理定区间",
+     "grade": "高一"
+    },
+    {
+     "op": "add",
+     "uid": "g2-tangent-01",
+     "title": "曲线在某点处的切线方程",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-mono-01",
+     "title": "用导数求单调区间（x²e⁻ˣ）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-param-01",
+     "title": "由极值点个数求参数范围",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-discuss-01",
+     "title": "含参函数单调区间讨论（ln x − ax）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-seq-01",
+     "title": "等差数列前 n 项和的最值",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-ineq-01",
+     "title": "恒成立求参数范围",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-zeros-01",
+     "title": "由导数讨论函数零点个数",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g2-cubic-01",
+     "title": "三次函数的单调性与极值（多选）",
+     "grade": "高二"
+    },
+    {
+     "op": "add",
+     "uid": "g3-piece-01",
+     "title": "奇偶性 + 周期性 + 分段函数求值",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-cmp-01",
+     "title": "构造函数比较大小（ln 1.1 等）",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-ln-01",
+     "title": "函数性质综合 ln x − x + 1（多选）",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-paramzero-01",
+     "title": "分段函数零点个数求参数",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-exp-01",
+     "title": "eˣ − ax − 1 三问综合",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-shift-01",
+     "title": "极值点偏移证明 x₁ + x₂ > 2/e",
+     "grade": "高三"
+    },
+    {
+     "op": "add",
+     "uid": "g3-model-01",
+     "title": "二次函数模型：利润最大化",
+     "grade": "高三"
+    }
+   ]
+  }
+ ]
 }
