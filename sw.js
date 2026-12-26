@@ -1,6 +1,6 @@
 ﻿/* 函数实验室 · Service Worker（离线可用 + 可安装）
    HTML 采用「网络优先」，保证改动后刷新即生效；静态资源「缓存优先」。 */
-const CACHE = 'flab-whale-ocean-v11-stickers';
+const CACHE = 'flab-whale-ocean-v19-grade';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './whale-mark.svg',
   './whale-avatar.jpg', './whale-card.jpg', './whale-banner.jpg', './whale-lie.jpg', './support.png',
   "./whale-chibi-1.png", "./whale-chibi-2.png", "./whale-chibi-3.png", "./whale-chibi-4.png",
@@ -28,6 +28,16 @@ self.addEventListener('fetch', e => {
   let url;
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.origin !== location.origin) return;
+
+  // 题库周包 / manifest：网络优先（每周更新的静态 JSON 才能自动生效），离线时回退缓存
+  if (url.pathname.indexOf('/bank/') !== -1) {
+    e.respondWith(
+      fetch(req)
+        .then(res => { const cp = res.clone(); caches.open(CACHE).then(c => c.put(req, cp)); return res; })
+        .catch(() => caches.match(req, { ignoreSearch: true }))
+    );
+    return;
+  }
 
   if (req.mode === 'navigate') {
     e.respondWith(

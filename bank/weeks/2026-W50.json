@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "week": "2026-W50",
+ "updated": "2026-12-12",
+ "note": "新增高三 2 题：构造函数比大小（ln 1.02 / 0.02 / 0.02÷1.02）与 e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2 证明，强化「构造函数 + 二阶导」。",
+ "items": [
+  {
+   "op": "add",
+   "q": {
+    "uid": "w50-g3-cmp-02",
+    "grade": "高三",
+    "chapter": "g3-c2",
+    "diff": 3,
+    "type": "single",
+    "kps": [
+     "构造函数比大小",
+     "导数与单调性"
+    ],
+    "topic": "构造函数比较大小（ln 1.02、0.02、0.02/1.02）",
+    "source": "本周新增 · 2026-W50",
+    "stem": "设 <span class=\"m\">a = ln 1.02</span>，<span class=\"m\">b = 0.02</span>，<span class=\"m\">c = 0.02/1.02</span>，则",
+    "ask": "",
+    "opts": [
+     "c &lt; a &lt; b",
+     "a &lt; b &lt; c",
+     "a &lt; c &lt; b",
+     "c &lt; b &lt; a"
+    ],
+    "ans": 0,
+    "answer": "A（c &lt; a &lt; b）",
+    "an": {
+     "idea": "三数都是 x = 0.02 附近的小正数：a = ln(1 + x)，b = x，c = x/(1 + x)。a 与 b 比用经典不等式 ln(1 + x) &lt; x；a 与 c 比构造差函数 h(x) = ln(1 + x) − x/(1 + x)；b 与 c 的大小显见。以 x = 0.02 代入串起来即可。",
+     "steps": [
+      "比较 a 与 b：令 h<sub>1</sub>(x) = ln(1 + x) − x（x ≥ 0），h<sub>1</sub>′(x) = 1/(1 + x) − 1 = −x/(1 + x) &lt; 0（x &gt; 0），h<sub>1</sub> 在 [0, +∞) 上严格递减，故 x = 0.02 时 ln 1.02 &lt; 0.02，即 a &lt; b。",
+      "比较 c 与 a：令 h(x) = ln(1 + x) − x/(1 + x)（x ≥ 0），h(0) = 0。h′(x) = 1/(1 + x) − [(1 + x) − x]/(1 + x)<sup>2</sup> = 1/(1 + x) − 1/(1 + x)<sup>2</sup> = x/(1 + x)<sup>2</sup>。",
+      "当 x &gt; 0 时 h′(x) &gt; 0，h 在 [0, +∞) 上严格递增，所以 h(0.02) &gt; h(0) = 0，即 ln 1.02 &gt; 0.02/1.02，也就是 a &gt; c。",
+      "比较 c 与 b：c = 0.02/1.02 &lt; 0.02 = b（分母大于 1，值变小）。",
+      "合并得 c &lt; a &lt; b，选 A。"
+     ],
+     "keys": [
+      "常用不等式：ln(1 + x) &lt; x（x &gt; 0）；x/(1 + x) &lt; ln(1 + x)（x &gt; 0）。",
+      "构造 h(x) = ln(1 + x) − x/(1 + x)，求导得 h′(x) = x/(1 + x)<sup>2</sup> &gt; 0。",
+      "作差之后求导，是判断两数大小的通法。"
+     ],
+     "pit": [
+      "<b>凭感觉判断</b>：ln 1.02 ≈ 0.019803 与 0.02/1.02 ≈ 0.019608 极为接近，必须构造差函数严格证明。",
+      "<b>求导算错</b>：把 x/(1 + x) 的导数写成 1/(1 + x)<sup>2</sup> 后直接与前项合并出错（正确的是 1/(1 + x)<sup>2</sup>，但要用 1/(1+x) − 1/(1+x)<sup>2</sup> 得到 x/(1+x)<sup>2</sup>）。",
+      "<b>选项顺序看反</b>：题目按由小到大排列，应选 c &lt; a &lt; b 对应的选项。"
+     ],
+     "fin": "c &lt; a &lt; b，选 A。"
+    },
+    "since": "2026-W50"
+   }
+  },
+  {
+   "op": "add",
+   "q": {
+    "uid": "w50-g3-ineq-02",
+    "grade": "高三",
+    "chapter": "g3-c4",
+    "diff": 2,
+    "type": "essay",
+    "kps": [
+     "导数与不等式证明",
+     "导数运算"
+    ],
+    "topic": "构造函数证明 e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2",
+    "source": "本周新增 · 2026-W50",
+    "stem": "证明：当 <span class=\"m\">x &gt; 0</span> 时，<span class=\"m\">e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2</span>。",
+    "ask": "",
+    "answer": "证明见解析（两次求导，利用 e<sup>x</sup> &gt; 1 + x）。",
+    "an": {
+     "idea": "直接证明不好下手，把它移项看成函数 F(x) = e<sup>x</sup> − 1 − x − x<sup>2</sup>/2 与 0 比较。F(0) = 0，F′(x) = e<sup>x</sup> − 1 − x，而 e<sup>x</sup> − 1 − x 的符号是已知的（e<sup>x</sup> ≥ x + 1，等号仅在 x = 0）；也可以再求导一次严格说明 F′ 的符号。",
+     "steps": [
+      "令 F(x) = e<sup>x</sup> − 1 − x − x<sup>2</sup>/2（x ≥ 0），则 F(0) = 1 − 1 − 0 − 0 = 0。",
+      "求导：F′(x) = e<sup>x</sup> − 1 − x。",
+      "再求导：F″(x) = e<sup>x</sup> − 1。当 x &gt; 0 时 e<sup>x</sup> &gt; e<sup>0</sup> = 1，所以 F″(x) &gt; 0，F′ 在 [0, +∞) 上严格递增。",
+      "因此 x &gt; 0 时 F′(x) &gt; F′(0) = 1 − 1 − 0 = 0。",
+      "所以 F 在 [0, +∞) 上严格递增，x &gt; 0 时 F(x) &gt; F(0) = 0，即 e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2。证毕。",
+      "另法：F′(x) = e<sup>x</sup> − (1 + x) ≥ 0（由 e<sup>x</sup> ≥ 1 + x，等号仅 x = 0），故 F 在 [0, +∞) 递增，x &gt; 0 时 F(x) &gt; F(0) = 0。"
+     ],
+     "keys": [
+      "(e<sup>x</sup>)′ = e<sup>x</sup>；F′(x) = e<sup>x</sup> − 1 − x，F″(x) = e<sup>x</sup> − 1。",
+      "F″ &gt; 0 ⟹ F′ 递增 ⟹ F′ &gt; F′(0) = 0 ⟹ F 递增。",
+      "经典不等式 e<sup>x</sup> ≥ 1 + x（x ∈ R），等号仅 x = 0；常用来给 F′(x) 判号。"
+     ],
+     "pit": [
+      "<b>只求一次导就断言 F′(x) &gt; 0</b>：e<sup>x</sup> − 1 − x 为正本身需要证明（再求导或引用经典不等式），否则是循环论证。",
+      "<b>忽略端点</b>：F 的单调性在 [0, +∞) 上说明，严格不等式只在 x &gt; 0 成立，x = 0 时取等号。",
+      "<b>二阶导数写错</b>：F″(x) = e<sup>x</sup> − 1（漏掉 −1），会误判 F″(0) = 1 &gt; 0。"
+     ],
+     "fin": "两次求导得 F′(x) &gt; 0（x &gt; 0），从而 F 在 (0, +∞) 递增，e<sup>x</sup> &gt; 1 + x + x<sup>2</sup>/2。"
+    },
+    "since": "2026-W50"
+   }
+  }
+ ]
+}
