@@ -2551,6 +2551,10 @@ html.theme-fade body,html.theme-fade body *,html.theme-fade body *::before,html.
   filter:brightness(.86) saturate(.92)!important;
 }
 
+[data-theme="dark"] .home-study-start .study-art{
+  filter:brightness(.88) contrast(.98) saturate(.94) drop-shadow(0 8px 16px rgba(0,0,0,.55));
+}
+
 /* ============ 更新日志弹窗：分组与变更类型徽标 ============ */
 #changelog .guidebox{max-width:580px}
 #changelog .cl-body{padding:13px 18px 4px;max-height:min(56vh,470px);overflow:auto;overscroll-behavior:contain;animation:clIn .3s cubic-bezier(.2,.72,.3,1) both}
@@ -2575,7 +2579,7 @@ html.theme-fade body,html.theme-fade body *,html.theme-fade body *::before,html.
 [data-theme="dark"] #changelog .cl-tag.del{color:#829cb8;background:rgba(130,180,230,.08);border-color:rgba(130,180,230,.16)}
 body.cl-lock{overflow:hidden}
 @media(max-width:560px){
-  #changelog .cl-body{padding:11px 12px 4px;max-height:min(58vh,480px)}
+  #changelog .cl-body{padding:11px 12px 54px;max-height:min(58vh,480px)}
   #changelog .cl-item{padding:9px 10px;gap:8px}
   #changelog .cl-txt{font-size:12px}
 }
@@ -3529,22 +3533,22 @@ body.cl-lock{overflow:hidden}
       <img class="guideavatar" src="whale-avatar.jpg" alt="本鲸">
       <div>
         <span class="guidekick">更新日志 · 2026-12-27</span>
-        <h3 id="changelogTitle">夜色更柔，卡片更好看</h3>
-        <p id="changelogDesc">这次继续打磨深色模式：首页夜景、卡片进度条和细节都更柔和；三角函数、导函数和 110 道题库也都在。</p>
+        <h3 id="changelogTitle">贴纸抠干净啦，夜色也更柔</h3>
+        <p id="changelogDesc">这次把鲸鱼娘贴纸 03 换成透明背景抠图版，暗色学习卡插画也降了亮；三角函数、导函数和 110 道题库都在。</p>
       </div>
     </div>
     <div class="cl-body">
       <div class="cl-sec">
         <div class="cl-sec-t">本次更新</div>
-        <div class="cl-item"><span class="cl-tag add">新增</span><div class="cl-txt"><b>夜景主视觉</b>：换上「渊海夜」深海夜景插画，暗色首页不发白、没有接缝。</div></div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>暗色卡片精修</b>：进度条改用主题色渐变，悬停/按下有轻反馈，贴纸降白边、悬浮按钮柔影。</div></div>
-        <div class="cl-item"><span class="cl-tag tune">调整</span><div class="cl-txt"><b>主题色与离线缓存</b>：浏览器暗色栏改为 #060d16，离线包升级至 v31。</div></div>
-        <div class="cl-item"><span class="cl-tag del">移除</span><div class="cl-txt"><b>旧版高亮「深海蓝」配色</b>：避免过亮蓝面与刺眼白底。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>鲸鱼娘贴纸 03 换新</b>：改成透明背景抠图版（196×420），边缘更干净，贴在哪都不带底色。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>暗色学习卡插画降亮</b>：新增柔光滤镜，减少高光与眩光，和「渊海夜」夜景更协调。</div></div>
+        <div class="cl-item"><span class="cl-tag tune">调整</span><div class="cl-txt"><b>离线缓存升级</b>：Service Worker 升至 v33，贴纸与夜景主视觉一并刷新。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>暗色卡片与进度条精修</b>：进度条用主题色渐变，悬停/按下有轻反馈，悬浮按钮柔影。</div></div>
       </div>
       <div class="cl-sec">
         <div class="cl-sec-t">同期上线</div>
         <div class="cl-item"><span class="cl-tag add">新增</span><div class="cl-txt"><b>高一三角函数 + 高二导函数</b>：6 个互动实验、30 道白话详解题，两个年级分开排。</div></div>
-        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>题库与随手练</b>：统一题库 110 题；本区随手练样式一致、刷新题不重复。</div></div>
+        <div class="cl-item"><span class="cl-tag upd">优化</span><div class="cl-txt"><b>题库与随手练</b>：统一题库 110 题；本区随手练样式一致、刷新题不重复；暗色夜景主视觉「渊海夜」。</div></div>
       </div>
     </div>
     <div class="guidefoot">
@@ -3635,7 +3639,7 @@ function extreme(f, p, q) {
 /* ================= 全局状态 ================= */
 const LEARNING_MODULES = ['m1', 'm2', 'm3', 'm4', 'm5', 'm6', 'm9', 'm10', 'm11'];
 let QUIZ_TOTAL = 12;
-const APP_VER = '2026.12.27.1';
+const APP_VER = '2026.12.27.2';
 const state = {
   visited: store.get('visited', []),
   history: (function () {
