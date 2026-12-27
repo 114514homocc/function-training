@@ -578,6 +578,9 @@ sup{font-size:.7em;font-style:normal}
 }
 /* ============ 页脚：支持作者 ============ */
 .support{margin-top:18px;text-align:center;padding:20px 16px}
+.supbtns{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 auto 14px}
+.supbtns .suplink{text-decoration:none;white-space:nowrap}
+.supbtns .suplink.ghost{border-bottom:0}
 .suplink{display:block;width:-moz-max-content;width:max-content;margin:0 auto 14px;
   font-size:13.5px;color:var(--cyan);text-decoration:none;
   border-bottom:1px dashed color-mix(in srgb,var(--cyan) 45%,transparent);padding-bottom:2px;transition:.15s}
@@ -846,7 +849,7 @@ main>.scroll{flex:1 1 auto;min-height:0;height:100%;}
 .home-study-exam .study-art{width:40%;height:100%;right:0;object-fit:cover;object-position:58% center;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.3) 18%,#000 38%);opacity:.97}
 #v-home .footnote{display:none}
 .support{width:calc(100% - 276px);border:0;box-shadow:none;background:transparent;border-radius:0;margin:16px 0 0 32px;padding:4px 12px 12px}
-.support .suplink{margin-bottom:3px;font-size:12.5px;padding:0;border:0}
+.support .supbtns{margin-bottom:3px}
 .support .supmeta{border-top:1px dashed #d7e9fb;text-align:center;display:flex;justify-content:center;gap:14px;padding-top:7px;font-size:10px;line-height:1.7;width:100%}
 .rail{position:relative;z-index:2;gap:13px;padding:18px 12px 0;background:linear-gradient(180deg,#f7fbff 0%,#f3f9ff 68%,#e7f4ff 100%);border-right:1px solid rgba(94,168,232,.18);overflow:hidden}
 .brand{gap:9px;padding:0 8px 8px}
@@ -3440,7 +3443,10 @@ body.cl-lock{overflow:hidden}
 
       <!-- ================= 页脚：支持我 ================= -->
       <div class="card support" id="support">
-        <a href="#" class="suplink" id="suplink">支持作者 ↗</a>
+        <div class="supbtns">
+          <a href="https://ifdian.net/a/Eric-cc" class="btn sm suplink" id="suplink" target="_blank" rel="noopener">❤️ 爱发电支持 ↗</a>
+          <button class="btn ghost sm suplink" id="suplink-wx" type="button">微信扫码支持</button>
+        </div>
         <div class="supmeta">
           <div><b>作者</b>：B站 <b>Lazy1145</b></div>
           <div><b>问题和改进建议可反馈至邮箱</b>：<a href="mailto:cc114514223@gmail.com" id="supmail" title="点一下复制邮箱">cc114514223@gmail.com</a> <span class="suptip">（点击复制）</span></div>
@@ -10331,14 +10337,18 @@ function showSupportModal() {
   openModal(`
     <h3 style="text-align:center;margin-bottom:4px">支持作者</h3>
     <p class="sub" style="text-align:center">制作不易，求赏脸支持一下</p>
-    <div style="text-align:center;margin:10px 0 2px">
+    <div class="btnrow" style="margin:14px 0 2px;justify-content:center">
+      <a class="btn sm" href="https://ifdian.net/a/Eric-cc" target="_blank" rel="noopener" style="text-decoration:none">❤️ 去爱发电支持 ↗</a>
+      <button class="btn ghost sm" id="supWx" type="button">微信扫码支持</button>
+    </div>
+    <div id="supwxbox" style="display:none;text-align:center;margin:10px 0 2px">
       <img src="support.png" alt="微信赞赏码" style="width:min(232px,64vw);height:auto;border-radius:12px;background:#fff;padding:6px;border:1px solid var(--line)"
         onerror="this.style.display='none';var f=document.getElementById('supfail');if(f)f.style.display='block'">
       <div id="supfail" style="display:none;padding:26px 14px;border:1px dashed var(--line);border-radius:12px;color:var(--dim2);font-size:12.5px;line-height:1.9">
         赞赏码没加载出来<br>（站点里缺 support.png，和 index.html 一起上传即可）<br>也可以直接发邮件联系作者
       </div>
+      <p class="muted" style="text-align:center;font-size:11.5px;margin:8px 0 0">微信扫码支持 · 金额随意</p>
     </div>
-    <p class="muted" style="text-align:center;font-size:11.5px;margin:8px 0 0">微信扫码支持 · 金额随意</p>
     <div class="supmeta">
       <div><b>作者</b>：B站 <b>Lazy1145</b></div>
       <div><b>问题可反馈至邮箱</b>：<a href="mailto:${SUPPORT_MAIL}">${SUPPORT_MAIL}</a></div>
@@ -10347,6 +10357,8 @@ function showSupportModal() {
       <button class="btn ghost sm" id="supCopyMail">复制邮箱</button>
       <button class="btn sm" id="supOk">好的</button>
     </div>`);
+  const wx = $('#supWx');
+  if (wx) wx.addEventListener('click', () => { const b = $('#supwxbox'); if (b) b.style.display = b.style.display === 'none' ? 'block' : 'none'; });
   const cm = $('#supCopyMail');
   if (cm) cm.addEventListener('click', () => copyText(SUPPORT_MAIL, '邮箱已复制：' + SUPPORT_MAIL));
   const ok2 = $('#supOk'); if (ok2) ok2.addEventListener('click', closeTaunt);
@@ -10869,9 +10881,9 @@ try {
     if (window.innerWidth > 860) whaleOpen(true);
   }],
   ['支持作者弹窗', () => {
-    const qr = $('#supqr'), lk = $('#suplink');
+    const qr = $('#supqr'), wx = $('#suplink-wx');
     if (qr) qr.addEventListener('click', e => { if (e && e.preventDefault) e.preventDefault(); showSupportModal(); });
-    if (lk) lk.addEventListener('click', e => { if (e && e.preventDefault) e.preventDefault(); showSupportModal(); });
+    if (wx) wx.addEventListener('click', () => showSupportModal());
   }],
   ['重置学习进度', () => {
     const rb = document.getElementById('resetprogress');
