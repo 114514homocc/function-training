@@ -862,8 +862,8 @@ main>.scroll{flex:1 1 auto;min-height:0;height:100%;}
 .home-study-exam .study-art{width:40%;height:100%;right:0;object-fit:cover;object-position:58% center;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.3) 18%,#000 38%);opacity:.97}
 #v-home .footnote{display:none}
 .support{width:calc(100% - 276px);border:0;box-shadow:none;background:transparent;border-radius:0;margin:16px 0 0 32px;padding:4px 12px 12px}
-.support .suplink{margin-bottom:3px;font-size:12.5px;padding:0;border:0}
-.support .supmeta{border-top:1px dashed #d7e9fb;text-align:center;display:flex;justify-content:center;gap:14px;padding-top:7px;font-size:10px;line-height:1.7;width:100%}
+.support .suplink{margin-bottom:6px;font-size:12.5px;padding:0;border:0}
+.support .suplink:last-child{margin-bottom:0}
 .rail{position:relative;z-index:2;gap:13px;padding:18px 12px 0;background:linear-gradient(180deg,#f7fbff 0%,#f3f9ff 68%,#e7f4ff 100%);border-right:1px solid rgba(94,168,232,.18);overflow:hidden}
 .brand{gap:9px;padding:0 8px 8px}
 .brand .mark{background:transparent;box-shadow:none;width:47px;height:39px;border-radius:0;overflow:visible}
@@ -3457,9 +3457,7 @@ body.cl-lock{overflow:hidden}
       <!-- ================= 页脚：支持我 ================= -->
       <div class="card support" id="support">
         <a href="#" class="suplink" id="suplink">支持作者 ↗</a>
-        <div class="supmeta">
-          <div><a href="https://114514homocc.github.io/" target="_blank" rel="noopener">联系作者 ↗</a></div>
-        </div>
+        <a href="https://114514homocc.github.io/" target="_blank" rel="noopener" class="suplink" id="suplink-contact">联系作者 ↗</a>
       </div>
 
       <!-- ================= 页脚：免责声明 ================= -->
