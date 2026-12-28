@@ -589,6 +589,22 @@ sup{font-size:.7em;font-style:normal}
 .supmeta a{color:var(--cyan);text-decoration:none;border-bottom:1px dashed color-mix(in srgb,var(--cyan) 45%,transparent);word-break:break-all}
 .supmeta a:hover{color:var(--txt)}
 @media (max-width:420px){.supmeta{font-size:11.8px}}
+/* ============ 页脚：免责声明 ============ */
+.disc{max-width:760px;margin:10px auto 30px;padding:0 16px;text-align:center}
+.disc-sum{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 15px;font-size:12.5px;color:var(--dim2);border:1px solid var(--line);border-radius:999px;transition:.15s;user-select:none;-webkit-user-select:none}
+.disc-sum:hover{color:var(--cyan);border-color:color-mix(in srgb,var(--cyan) 55%,transparent)}
+.disc-sum::-webkit-details-marker{display:none}
+.disc-sum::marker{content:""}
+.disc-arrow{font-size:10px;line-height:1;transition:transform .22s}
+.disc[open] .disc-arrow{transform:rotate(180deg)}
+.disc-body{margin-top:14px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(4px);text-align:left;font-size:12.5px;line-height:1.95;color:var(--dim)}
+.disc-body h4{margin:18px 0 6px;font-size:13px;color:var(--txt);font-weight:700}
+.disc-body h4:first-child{margin-top:0}
+.disc-body p{margin:6px 0}
+.disc-body ol{margin:6px 0 6px 2px;padding-left:20px}
+.disc-body li{margin:4px 0}
+.disc-body b{color:var(--txt)}
+@media (max-width:420px){.disc-body{padding:15px 14px;font-size:12px;line-height:1.85}}
 /* ============ 鲸鱼娘助教 ============ */
 .whalefab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;
   width:58px;height:58px;border-radius:50%;border:1px solid color-mix(in srgb,var(--cyan) 35%,transparent);
@@ -3446,6 +3462,38 @@ body.cl-lock{overflow:hidden}
           <div><b>问题和改进建议可反馈至邮箱</b>：<a href="mailto:cc114514223@gmail.com" id="supmail" title="点一下复制邮箱">cc114514223@gmail.com</a> <span class="suptip">（点击复制）</span></div>
         </div>
       </div>
+
+      <!-- ================= 页脚：免责声明 ================= -->
+      <details class="disc" id="disc">
+        <summary class="disc-sum">免责声明 <span class="disc-arrow" aria-hidden="true">▾</span></summary>
+        <div class="disc-body">
+          <h4>一、声明主体与适用范围</h4>
+          <p>本声明适用于「函数实验室」网站及应用（以下简称"本站"）所提供的全部内容、功能与服务，包括但不限于学习内容、互动实验、题库、解析、知识地图、速查表及其他辅助材料。凡浏览、下载、使用本站任何内容的用户，均视为已阅读并同意本声明的全部条款。</p>
+          <h4>二、信息准确性与风险提示</h4>
+          <p>本站内容基于现有资料整理制作，力求准确、完整与及时，但不对其准确性、完整性、时效性、适用性或可靠性作出任何明示或默示的保证。内容可能存在遗漏、滞后、笔误或疏漏，亦可能随教材版本、课程标准或考试政策的调整而发生变化。请以官方发布的最新教材、课程标准、考试大纲及权威机构信息为准。</p>
+          <h4>三、用户自行判断并承担使用风险</h4>
+          <p>本站内容仅供学习与参考，用户应结合自身实际情况独立判断、审慎使用。因依赖、采信或使用本站内容（包括但不限于学习建议、题目、解析、结论）所产生的一切后果与风险，均由用户自行承担。</p>
+          <h4>四、责任限制</h4>
+          <p>在法律允许的最大范围内，本站及其作者对因使用或无法使用本站内容而导致的任何直接、间接、附带、特殊或后果性损失（包括但不限于成绩波动、时间损失、数据丢失、设备损害等）不承担任何责任。本站不保证服务不中断、无错误或无缺陷，亦不对因网络、设备、技术故障或第三方原因导致的服务中断或数据问题负责。</p>
+          <h4>五、不构成专业建议</h4>
+          <p>本站内容仅作一般性学习参考，不构成任何形式的教学承诺、升学指导、考试押题或其他专业意见。涉及升学、选科、志愿填报等重要决定，请咨询学校教师、专业机构或其他具备相应资质的专业人士。</p>
+          <h4>六、外部链接与第三方内容</h4>
+          <p>本站可能包含指向第三方网站或资源的链接（如支持渠道、外部参考等）。此类链接仅为方便用户而提供，本站对其内容、可用性及隐私政策不承担任何责任，用户访问第三方内容的风险由其自行承担。</p>
+          <h4>七、捐赠支持</h4>
+          <ol>
+            <li><b>自愿与无偿</b>：本站提供的所有学习内容均免费开放使用。用户通过页面内"支持作者"入口（包括爱发电、微信扫码等渠道）向作者提供的任何资金支持，均属用户完全自愿、无偿的赠与行为，不构成对本站内容或服务的购买，亦不产生任何商品、服务或对价关系。</li>
+            <li><b>不附带额外义务或特权</b>：除本站明确说明的感谢或致谢方式外，捐赠不附带任何承诺性的额外功能、优先服务、答疑义务或其他对等权益。请勿将捐赠理解为交易、投资或会员服务。</li>
+            <li><b>捐赠不可撤回</b>：除适用法律另有规定外，捐赠一经支付，原则上不支持退款或撤回。请用户在捐赠前确认金额与意愿。</li>
+            <li><b>未成年人捐赠</b>：未满十八周岁的用户在进行捐赠前，应取得其监护人同意，并由监护人对其捐赠行为及后果负责。</li>
+            <li><b>渠道与资金用途</b>：本站仅通过页面内明示的官方渠道接收捐赠，不对任何第三方冒用、仿冒的收款渠道承担责任。捐赠款项将用于支持本站的维护与持续更新，作者有权自主决定其具体用途，无需逐笔公示。</li>
+            <li><b>第三方平台规则</b>：通过爱发电、微信支付等第三方平台进行的捐赠，除遵守本声明外，还应遵守相应第三方平台的服务条款、规则与隐私政策；相关交易争议与资金问题，用户应优先向对应平台咨询处理。</li>
+          </ol>
+          <h4>八、声明的更新</h4>
+          <p>本站可根据实际情况随时修改本免责声明，更新后的声明自公布之日起生效。请用户定期查阅本声明以了解最新内容。若用户在声明修改后继续使用本站，即视为接受修改后的条款。</p>
+          <h4>九、其他</h4>
+          <p>本声明未提及的事项，以适用的法律法规及本站的其他说明为准。如本声明中的任何条款被认定为无效或不可执行，不影响其余条款的效力。</p>
+        </div>
+      </details>
     </div>
   </main>
 </div>
