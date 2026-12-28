@@ -3458,8 +3458,7 @@ body.cl-lock{overflow:hidden}
       <div class="card support" id="support">
         <a href="#" class="suplink" id="suplink">支持作者 ↗</a>
         <div class="supmeta">
-          <div><b>作者</b>：B站 <b>Lazy1145</b></div>
-          <div><b>问题和改进建议可反馈至邮箱</b>：<a href="mailto:cc114514223@gmail.com" id="supmail" title="点一下复制邮箱">cc114514223@gmail.com</a> <span class="suptip">（点击复制）</span></div>
+          <div><a href="https://114514homocc.github.io/" target="_blank" rel="noopener">联系作者 ↗</a></div>
         </div>
       </div>
 
@@ -10353,8 +10352,7 @@ function showSummaryModal() {
   });
   const ok = $('#sumOk'); if (ok) ok.addEventListener('click', closeTaunt);
 }
-/* 点击页脚「支持作者」→ 弹窗：赞赏码 + 作者 + 反馈邮箱 */
-const SUPPORT_MAIL = 'cc114514223@gmail.com';
+/* 点击页脚「支持作者」→ 弹窗：赞赏码 + 联系作者 */
 /* 通用复制：点一下就有反馈，不依赖系统邮件客户端 */
 function copyText(txt, okMsg) {
   let ok = false;
@@ -10387,22 +10385,18 @@ function showSupportModal() {
       <img src="support.png" alt="微信赞赏码" style="width:min(232px,64vw);height:auto;border-radius:12px;background:#fff;padding:6px;border:1px solid var(--line)"
         onerror="this.style.display='none';var f=document.getElementById('supfail');if(f)f.style.display='block'">
       <div id="supfail" style="display:none;padding:26px 14px;border:1px dashed var(--line);border-radius:12px;color:var(--dim2);font-size:12.5px;line-height:1.9">
-        赞赏码没加载出来<br>（站点里缺 support.png，和 index.html 一起上传即可）<br>也可以直接发邮件联系作者
+        赞赏码没加载出来<br>（站点里缺 support.png，和 index.html 一起上传即可）<br>也可以前往下方「联系作者」主页
       </div>
       <p class="muted" style="text-align:center;font-size:11.5px;margin:8px 0 0">微信扫码支持 · 金额随意</p>
     </div>
     <div class="supmeta">
-      <div><b>作者</b>：B站 <b>Lazy1145</b></div>
-      <div><b>问题可反馈至邮箱</b>：<a href="mailto:${SUPPORT_MAIL}">${SUPPORT_MAIL}</a></div>
+      <div><a href="https://114514homocc.github.io/" target="_blank" rel="noopener">联系作者 ↗</a></div>
     </div>
-    <div class="btnrow" style="margin-top:12px;justify-content:space-between">
-      <button class="btn ghost sm" id="supCopyMail">复制邮箱</button>
+    <div class="btnrow" style="margin-top:12px;justify-content:center">
       <button class="btn sm" id="supOk">好的</button>
     </div>`);
   const wx = $('#supWx');
   if (wx) wx.addEventListener('click', () => { const b = $('#supwxbox'); if (b) b.style.display = b.style.display === 'none' ? 'block' : 'none'; });
-  const cm = $('#supCopyMail');
-  if (cm) cm.addEventListener('click', () => copyText(SUPPORT_MAIL, '邮箱已复制：' + SUPPORT_MAIL));
   const ok2 = $('#supOk'); if (ok2) ok2.addEventListener('click', closeTaunt);
 }
 function openModal(html) {
@@ -10905,10 +10899,6 @@ try {
     applyTheme(state.theme);
   }],
   ['首页卡片', () => paintHomeCards()],
-  ['页脚邮箱', () => {
-    const m = $('#supmail');
-    if (m) m.addEventListener('click', () => { copyText(SUPPORT_MAIL, '邮箱已复制，粘到邮件里就行'); });
-  }],
   ['进阶卡', () => paintExtra()],
   ['鲸鱼娘助教', () => {
     const fab = $('#whalefab'), cl = $('#wclose'), pn = $('#whalepanel');
